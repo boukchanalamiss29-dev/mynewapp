@@ -1,38 +1,74 @@
-.App {
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center; /* centre le contenu horizontalement */
+  }
+
+  .header {
+    background-color: #007bff; /* bleu similaire à ton image */
+    color: white;
+    padding: 40px 20px;
+    max-width: 800px;  /* largeur du header comme sur ton image */
+    margin: 50px auto 20px auto; /* centre horizontalement et espace vertical */
+   
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* petite ombre pour style */
+  }
+
+  .header h1 {
+    margin: 0;
+    font-size: 2.5em;
+  }
+
+  .header p {
+    margin: 10px 0 0 0;
+    font-size: 1.1em;
+    opacity: 0.8; /* texte légèrement plus clair */
+  }
+
+.recipes {
   text-align: center;
+  padding: 40px 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.cards {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 30px;
+  margin-top: 30px;
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color: gray;
+  padding-bottom: 15px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #eee;
+  margin-top: 40px;
 }
